@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "2d73edc91ee9467485f7066561b1e2e7",
+    "content-hash": "4df3e8f7a63cfa23b25021008c69d9fc",
     "packages": [
         {
             "name": "helsingborg-stad/acf-export-manager",
